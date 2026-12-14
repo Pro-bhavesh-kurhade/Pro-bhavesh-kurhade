@@ -5,7 +5,7 @@ import { COMPETENCY_MATRIX, EDUCATION_TIMELINE } from '../data/profileData';
 export const CredentialsAndSkills: React.FC = () => {
   return (
     <>
-      {/* Band 4 — ICAI & Academic Progression Ledger */}
+      {/* Band 4 - ICAI & Academic Progression Ledger */}
       <section id="credentials" className="border-b border-[#E3E6E1] bg-[#F4F5F2] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="max-w-3xl">
@@ -63,7 +63,7 @@ export const CredentialsAndSkills: React.FC = () => {
         </div>
       </section>
 
-      {/* Band 5 — Core Competency Specification Matrix */}
+      {/* Band 5 - Core Competency Specification Matrix */}
       <section id="capabilities" className="bg-[#FDFDFB] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="max-w-3xl">

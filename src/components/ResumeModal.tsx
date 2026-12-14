@@ -98,7 +98,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
         >
           <div className="overflow-hidden rounded-lg bg-white shadow-2xl">
             <div className="flex items-center justify-between border-b border-[#E3E6E1] bg-[#F4F5F2] px-4 py-1.5 text-[11px] font-medium text-[#64707D]">
-              <span>Page 1 of 2 — Summary, Technical Stack &amp; yourCFO Advisory Experience</span>
+              <span>Page 1 of 2 - Summary, Technical Stack &amp; yourCFO Advisory Experience</span>
               <span className="tabular-nums">Bhavesh Kurhade</span>
             </div>
             <img
@@ -110,7 +110,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
 
           <div className="overflow-hidden rounded-lg bg-white shadow-2xl">
             <div className="flex items-center justify-between border-b border-[#E3E6E1] bg-[#F4F5F2] px-4 py-1.5 text-[11px] font-medium text-[#64707D]">
-              <span>Page 2 of 2 — Audit, FDD, Automation, ICAI Progression &amp; Simulations</span>
+              <span>Page 2 of 2 - Audit, FDD, Automation, ICAI Progression &amp; Simulations</span>
               <span className="tabular-nums">Bhavesh Kurhade</span>
             </div>
             <img

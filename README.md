@@ -17,14 +17,14 @@ CA Finalist with **2 years of hands-on experience at yourCFO** across Ind AS fin
 | **Statutory Compliance Record** | **100% On-Time Filings · Zero Penalty Assessments** across GST, TDS & ITR |
 | **ICAI Track Record** | **1st Attempt** in CA Inter (**3 Exemptions**) & CA Foundation (**231/400**) |
 | **CA Final Standing** | Group 1 appeared May 2026 · **Target Nov 2026** |
-| **Undergraduate Degree** | **B.Com — 7.9 / 10 CGPA (Grade B+)** · University of Mumbai (*2021 – 2024*) |
+| **Undergraduate Degree** | **B.Com - 7.9 / 10 CGPA (Grade B+)** · University of Mumbai (*2021 – 2024*) |
 
 ---
 
 ## Professional Experience
 
-### **yourCFO** — *Financial Consulting & CFO Advisory Services*
-**Article Assistant — Accounts, Taxation & Financial Advisory** · *Aug 2023 – Aug 2025 · Thane / Mumbai, India*
+### **yourCFO** - *Financial Consulting & CFO Advisory Services*
+**Article Assistant - Accounts, Taxation & Financial Advisory** · *Aug 2023 – Aug 2025 · Thane / Mumbai, India*
 
 - **Executive MIS & Ind AS Reporting:** Structured periodic executive MIS decks, daily cash-position trackers, and deposit reconciliations for leadership; assisted partner CFOs in finalizing **Ind AS financial statements** and consolidation schedules.
 - **Multi-Tier Revenue Reconciliations & Controls:** Designed and operated multi-tier reconciliation frameworks resolving discrepancies across payment gateway settlements, user digital wallets, and accounting ledgers across high transaction volumes for online gaming and tech clients.
@@ -38,9 +38,9 @@ CA Finalist with **2 years of hands-on experience at yourCFO** across Ind AS fin
 ## Technical Projects & Global Simulations
 
 - **Python-Based Financial Data Automation (`2024 – Present`):** Automated ledger scrutiny, batch financial data processing, and reconciliation schedules using `Python`, `pandas`, and `openpyxl`.
-- **[InvoiceDesk — Local Invoice Review & Tally Pre-Posting App](https://github.com/Pro-bhavesh-kurhade/invoice-automation):** Browser-based invoice review tool built with `Python`, `Flask`, and `SQLite` featuring side-by-side PDF/image preview, structured GST/Tally fields, and local audit logging.
-- **Power BI Job Simulation — PwC Switzerland (`Jun 2024`):** Built interactive BI dashboards, DAX KPI models, and executive operational drill-downs.
-- **Advanced Excel Job Simulation — Goldman Sachs (`Jun 2024`):** Prepared dynamic financial models, multi-case scenario analyses, and automated financial datasets.
+- **[InvoiceDesk - Local Invoice Review & Tally Pre-Posting App](https://github.com/Pro-bhavesh-kurhade/invoice-automation):** Browser-based invoice review tool built with `Python`, `Flask`, and `SQLite` featuring side-by-side PDF/image preview, structured GST/Tally fields, and local audit logging.
+- **Power BI Job Simulation - PwC Switzerland (`Jun 2024`):** Built interactive BI dashboards, DAX KPI models, and executive operational drill-downs.
+- **Advanced Excel Job Simulation - Goldman Sachs (`Jun 2024`):** Prepared dynamic financial models, multi-case scenario analyses, and automated financial datasets.
 - **ICAI Advanced IT & MCS Training (`180 Hours`):** Completed 90 hours each of Advanced IT and Management & Communication Skills training.
 
 ---

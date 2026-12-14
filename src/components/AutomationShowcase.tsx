@@ -50,7 +50,7 @@ export const AutomationShowcase: React.FC = () => {
           </p>
         </div>
 
-        {/* Featured Workflow Blueprint — Multi-Tier Gateway & Tally Reconciliation Engine */}
+        {/* Featured Workflow Blueprint - Multi-Tier Gateway & Tally Reconciliation Engine */}
         <div className="mt-10 overflow-hidden rounded-xl border border-[#E3E6E1] bg-white">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#E3E6E1] bg-[#F4F5F2]/70 px-6 py-4">
             <div>

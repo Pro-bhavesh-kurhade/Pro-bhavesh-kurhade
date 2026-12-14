@@ -48,7 +48,7 @@ export const ExperienceSection: React.FC = () => {
             <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.025em] text-[#111820] sm:text-4xl">
               {EXPERIENCE_HEADER.company}{' '}
               <span className="font-normal text-[#64707D]">
-                — {EXPERIENCE_HEADER.companySubtitle}
+                - {EXPERIENCE_HEADER.companySubtitle}
               </span>
             </h2>
             <p className="mt-2 text-[15px] font-medium text-[#434E5B]">
@@ -297,7 +297,7 @@ export const ExperienceSection: React.FC = () => {
             </div>
           </div>
         ) : (
-          /* Full Reading View — All Workstreams Side by Side (>= 1024px) */
+          /* Full Reading View - All Workstreams Side by Side (>= 1024px) */
           <div className="mt-8 hidden gap-5 lg:grid lg:grid-cols-2">
             {filteredWorkstreams.map((item) => (
               <article

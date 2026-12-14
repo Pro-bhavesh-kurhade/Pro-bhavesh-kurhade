@@ -48,7 +48,7 @@ export const PROFILE = {
   resumePdfUrl: './Bhavesh_Kurhade_CA_Finalist_Resume.pdf',
   resumeFileName: 'Bhavesh_Kurhade_CA_Finalist_Resume.pdf',
   heroSummary:
-    'CA Finalist with 2 years of hands-on experience at yourCFO across Ind AS financial reporting, statutory taxation, litigation support, and CFO advisory — pairing accounting rigor with Excel Power Query, Power BI, and Python.',
+    'CA Finalist with 2 years of hands-on experience at yourCFO across Ind AS financial reporting, statutory taxation, litigation support, and CFO advisory - pairing accounting rigor with Excel Power Query, Power BI, and Python.',
   fullSummary:
     'CA Finalist with 2 years of hands-on experience at yourCFO across taxation, litigation support, financial reporting, and CFO advisory. Practical experience in GST and Income Tax compliance, departmental notices, scrutiny matters, and tax demand-related submissions, including support for an Article 226 writ petition requiring travel to Kolkata. Experienced in Ind AS financial reporting, financial due diligence, executive MIS, and cash-flow tracking. Cleared CA Intermediate in the first attempt with exemptions in 3 subjects.',
 };
@@ -79,7 +79,7 @@ export const KEY_PROOF_METRICS = [
 export const EXPERIENCE_HEADER = {
   company: 'yourCFO',
   companySubtitle: 'Financial Consulting & CFO Advisory Services',
-  role: 'Article Assistant — Accounts, Taxation & Financial Advisory',
+  role: 'Article Assistant - Accounts, Taxation & Financial Advisory',
   period: 'Aug 2023 – Aug 2025',
   location: 'Thane / Mumbai, India',
 };
@@ -140,7 +140,7 @@ export const WORKSTREAMS: WorkstreamItem[] = [
       'Handled Income Tax and GST departmental notices end-to-end and supported senior advocates on high-stakes constitutional writ litigation.',
     highlights: [
       'Reviewed departmental scrutiny notices, compiled evidentiary reconciliations, drafted online submissions, and coordinated with tax officers across Mumbai and Thane.',
-      'Supported senior advocates with case briefs, documentation, and data reconciliations for an Article 226 writ petition — including travel to Kolkata for petition-related coordination.',
+      'Supported senior advocates with case briefs, documentation, and data reconciliations for an Article 226 writ petition - including travel to Kolkata for petition-related coordination.',
     ],
     tags: ['Article 226 Writ', 'Scrutiny Notices', 'Tax Officer Liaison', 'Kolkata Representation'],
     keyOutcome: 'On-ground legal & data brief support for Article 226 writ petition in Kolkata',
@@ -221,7 +221,7 @@ export const PROJECTS_AND_SIMULATIONS: ProjectSimulationItem[] = [
   {
     id: 'invoice-desk',
     type: 'Automation Project',
-    title: 'InvoiceDesk — Local Invoice Review & Tally Pre-Posting App',
+    title: 'InvoiceDesk - Local Invoice Review & Tally Pre-Posting App',
     organization: 'Open-Source Prototype',
     period: 'GitHub Repository',
     description:

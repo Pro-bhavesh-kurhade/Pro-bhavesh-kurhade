@@ -28,14 +28,14 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({ onOpenResumeModal 
   };
 
   const mailtoInterviewHref = `mailto:${PROFILE.email}?subject=${encodeURIComponent(
-    'Opportunity / Interview Conversation — Bhavesh Kurhade'
+    'Opportunity / Interview Conversation - Bhavesh Kurhade'
   )}`;
 
   return (
     <footer id="contact" className="bg-[#111820] text-[#F4F5F2]">
       <div className="mx-auto max-w-6xl px-5 py-18 sm:px-8 lg:py-22">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start">
-          {/* Left Column — Direct Interviewer Pitch & Actions */}
+          {/* Left Column - Direct Interviewer Pitch & Actions */}
           <div className="lg:col-span-7">
             <p className="font-mono-tech text-xs font-medium tracking-wider text-[#9BBCD6] uppercase">
               Direct Contact · Email Preferred
@@ -45,7 +45,7 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({ onOpenResumeModal 
             </h2>
             <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-[#B6C0CC]">
               Whether you are hiring for Corporate Finance, FP&amp;A, Statutory Tax &amp; Advisory,
-              or Finance Automation — feel free to drop an email directly or connect via LinkedIn.
+              or Finance Automation - feel free to drop an email directly or connect via LinkedIn.
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -77,7 +77,7 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({ onOpenResumeModal 
             </div>
           </div>
 
-          {/* Right Column — Clean Email, Location & Professional Links */}
+          {/* Right Column - Clean Email, Location & Professional Links */}
           <div className="rounded-xl border border-[#273340] bg-[#17202B] p-6 lg:col-span-5">
             <p className="font-mono-tech text-[11px] font-medium tracking-wider text-[#9BBCD6] uppercase">
               Direct Coordinates

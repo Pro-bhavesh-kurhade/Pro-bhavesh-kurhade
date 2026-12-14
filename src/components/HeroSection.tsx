@@ -31,7 +31,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResumeModal }) =
     <section id="top" className="border-b border-[#E3E6E1] bg-[#FDFDFB] pt-10 pb-14 lg:pt-14 lg:pb-16">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Left 7 Columns — Editorial Candidate Statement */}
+          {/* Left 7 Columns - Editorial Candidate Statement */}
           <div className="lg:col-span-7">
             <div className="inline-flex flex-wrap items-center gap-2 text-xs font-medium tracking-wide text-[#183B56]">
               <span className="font-mono-tech uppercase">CA FINALIST (ICAI)</span>
@@ -89,7 +89,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResumeModal }) =
               </button>
             </div>
 
-            {/* Direct Contact Strip — Instant Copy & Verified Links */}
+            {/* Direct Contact Strip - Instant Copy & Verified Links */}
             <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2.5 border-t border-[#E3E6E1] pt-5 text-[13px] text-[#434E5B]">
               <button
                 type="button"
@@ -134,7 +134,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResumeModal }) =
             </div>
           </div>
 
-          {/* Right 5 Columns — Structured Interviewer Dossier Card */}
+          {/* Right 5 Columns - Structured Interviewer Dossier Card */}
           <div className="lg:col-span-5">
             <div className="rounded-xl border border-[#E3E6E1] bg-white p-6 shadow-[0_1px_3px_rgba(17,24,32,0.03)]">
               <div className="flex items-center justify-between border-b border-[#E3E6E1] pb-3.5">
@@ -173,7 +173,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResumeModal }) =
                     CA Final (Target Nov 2026) · B.Com (7.9 CGPA)
                   </dd>
                   <dd className="text-[12.5px] text-[#434E5B]">
-                    CA Inter 1st Attempt — Exemptions in Accounts, Costing, Adv. Accounts
+                    CA Inter 1st Attempt - Exemptions in Accounts, Costing, Adv. Accounts
                   </dd>
                 </div>
 
@@ -200,7 +200,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResumeModal }) =
           </div>
         </div>
 
-        {/* Bottom Hairline Proof Bar — Fits cleanly inside initial 1440×900 viewport */}
+        {/* Bottom Hairline Proof Bar - Fits cleanly inside initial 1440×900 viewport */}
         <div className="mt-10 grid grid-cols-2 gap-6 border-t border-[#E3E6E1] pt-7 lg:grid-cols-4 lg:gap-8">
           {KEY_PROOF_METRICS.map((item) => (
             <div key={item.label} className="flex flex-col">
